@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "product-search-engine"
+abstract: "Production-ready multi-stack product search engine template. Supports Go, Java, Python, Node.js, and Rust with Elasticsearch, OpenSearch, MeiliSearch, Typesense, Algolia, full-text search, vector search, facets, autocomplete, personalization, analytics, Docker, Kubernetes, Helm, and CI/CD built-in."
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/product-search-engine"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
